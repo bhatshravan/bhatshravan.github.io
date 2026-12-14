@@ -9,6 +9,7 @@
 <meta property="og:description" content="Senior software engineer at Walmart Global Tech with six years across React, Java and Node.js. Built product-recall and donation systems used by thousands of stores, and RCS messaging products at Gupshup.">
 <meta property="og:type" content="profile">
 <meta name="theme-color" content="#08080a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2308080a'/%3E%3Ccircle cx='32' cy='27' r='11' fill='%23d8a15d'/%3E%3Cpath d='M8 46l13-8 9 5 10-7 16 10' fill='none' stroke='%23f2ead9' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E">
 <style>
   :root {
     --ink: #08080a;
@@ -182,7 +183,7 @@
     transform: translateY(-50%);
     display: none;
     flex-direction: column;
-    align-items: center;
+    align-items: flex-start;
     gap: 1.4rem;
     mix-blend-mode: difference;
   }
@@ -197,6 +198,7 @@
     display: flex;
     align-items: center;
     gap: 0.55rem;
+    width: 100%;
     text-decoration: none;
     font-family: var(--mono);
     font-size: 10px;
@@ -207,6 +209,8 @@
   }
 
   .rail-no {
+    flex: 0 0 18px;
+    width: 18px;
     font-size: 9px;
     letter-spacing: 0;
     color: var(--amber);
@@ -233,6 +237,7 @@
   .rail-now {
     writing-mode: vertical-rl;
     transform: rotate(180deg);
+    margin-left: calc(18px + 0.55rem);
     font-family: var(--mono);
     font-size: 9px;
     letter-spacing: 0.14em;
