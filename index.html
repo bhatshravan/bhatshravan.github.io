@@ -973,7 +973,12 @@
     font-size: clamp(2.6rem, 5vw, 4.6rem);
     line-height: 0.9;
     color: var(--faint);
+    white-space: nowrap;
     transition: color 0.6s ease;
+  }
+
+  .take-y--range {
+    font-size: clamp(2rem, 3.3vw, 3rem);
   }
 
   .take:hover .take-y,
@@ -1590,6 +1595,10 @@
     border-bottom: 1px solid var(--line);
   }
 
+  .closing--single {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
   .now-list {
     margin-top: 0.9rem;
   }
@@ -2008,14 +2017,14 @@
     <li><a href="#intermission" data-target="intermission"><span class="rail-no">IV</span><span class="rail-label">Intermission</span></a></li>
     <li><a href="#credits" data-target="credits"><span class="rail-no">V</span><span class="rail-label">Credits</span></a></li>
   </ol>
-  <span class="rail-now"><span data-now>01</span> / 10</span>
+  <span class="rail-now"><span data-now>01</span> / 12</span>
 </nav>
 
 <header class="hero" id="top">
   <div class="hero-bar">
     <span>Scene 01 — First Light</span>
-    <span class="bar-mid">A Portfolio in 10 Scenes</span>
-    <a class="lab-link" href="https://learn.bitstreak.in/portfolio/">Portfolio Lab <svg class="icon icon-arrow" width="12" height="12" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+    <span class="bar-mid">A Portfolio in 12 Scenes</span>
+    
   </div>
   <div class="hero-screen">
     <div class="scene" aria-hidden="true">
@@ -2102,18 +2111,58 @@
     <div class="shell">
       <header class="act-head" data-reveal>
         <span class="act-ghost" aria-hidden="true">II</span>
-        <p class="act-meta"><span class="n">Act II</span><span class="rule"></span><span>Scenes 03–07</span></p>
+        <p class="act-meta"><span class="n">Act II</span><span class="rule"></span><span>Scenes 03–09</span></p>
         <h2 id="work-title">The <em>Work</em></h2>
-        <p class="sub">05 scenes · 2018–Now. <span class="hint">Hover or tab into a row to read the production note.</span></p>
+        <p class="sub">07 scenes · 2018–Now. <span class="hint">Hover or tab into a row to read the production note.</span></p>
       </header>
       <div class="takes">
         <article class="take" tabindex="0" aria-labelledby="take-0-title" style="--d:0ms">
         <div class="take-year">
           <span class="take-no">Scene 03</span>
-          <span class="take-y">2023–Now</span>
+          <span class="take-y">2026</span>
         </div>
         <div class="take-main">
-          <h3 id="take-0-title">Product Removal</h3>
+          <h3 id="take-0-title">Pelican</h3>
+          <div class="take-body">
+            <div class="take-body-inner">
+              <p>A home-inventory API for homes, rooms and items, with projects, client access, uploads and role-based permissions.</p>
+              <p class="take-impact">Production-minded backend on Bun, Elysia, PostgreSQL and Cloudflare R2, with Supabase or Better Auth, Polar/Razorpay billing, sharp thumbnails and OpenTelemetry.</p>
+              <ul class="take-stack" aria-label="Stack">
+                <li>Bun</li><li>Elysia</li><li>PostgreSQL</li><li>Cloudflare R2</li><li>OpenTelemetry</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="take-aside">
+          <span class="take-kind">Personal · Bun / Elysia</span>
+          <span class="take-private">No public link</span>
+        </div></article><article class="take" tabindex="0" aria-labelledby="take-1-title" style="--d:80ms">
+        <div class="take-year">
+          <span class="take-no">Scene 04</span>
+          <span class="take-y">2026</span>
+        </div>
+        <div class="take-main">
+          <h3 id="take-1-title">Owl Trading Terminal</h3>
+          <div class="take-body">
+            <div class="take-body-inner">
+              <p>A trading terminal for Indian markets covering live prices, option-chain analytics, screeners, watchlists, paper signals and backtests.</p>
+              <p class="take-impact">Bun/Elysia backend and a React 19 frontend, with Kite, Shoonya and Groww broker integrations, Redis-backed price state, SSE/WebSocket streams and OpenTelemetry.</p>
+              <ul class="take-stack" aria-label="Stack">
+                <li>Bun</li><li>Elysia</li><li>React</li><li>Redis</li><li>OpenTelemetry</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="take-aside">
+          <span class="take-kind">Personal · Markets</span>
+          <span class="take-private">No public link</span>
+        </div></article><article class="take" tabindex="0" aria-labelledby="take-2-title" style="--d:160ms">
+        <div class="take-year">
+          <span class="take-no">Scene 05</span>
+          <span class="take-y take-y--range">2023–Now</span>
+        </div>
+        <div class="take-main">
+          <h3 id="take-2-title">Product Removal</h3>
           <div class="take-body">
             <div class="take-body-inner">
               <p>A microservice-based system built from scratch to replace legacy product-removal flows for merchandise across US Walmart stores.</p>
@@ -2127,13 +2176,13 @@
         <div class="take-aside">
           <span class="take-kind">Walmart · Microservices</span>
           <span class="take-private">No public link</span>
-        </div></article><article class="take" tabindex="0" aria-labelledby="take-1-title" style="--d:80ms">
+        </div></article><article class="take" tabindex="0" aria-labelledby="take-3-title" style="--d:240ms">
         <div class="take-year">
-          <span class="take-no">Scene 04</span>
-          <span class="take-y">2022–Now</span>
+          <span class="take-no">Scene 06</span>
+          <span class="take-y take-y--range">2022–Now</span>
         </div>
         <div class="take-main">
-          <h3 id="take-1-title">Global Donation Management System &amp; IES</h3>
+          <h3 id="take-3-title">Global Donation Management System &amp; IES</h3>
           <div class="take-body">
             <div class="take-body-inner">
               <p>Walmart&#39;s donation management system for CSR activities amounting to millions of dollars, implemented with React, Spring Boot and MongoDB.</p>
@@ -2147,13 +2196,13 @@
         <div class="take-aside">
           <span class="take-kind">Walmart · CSR platform</span>
           <span class="take-private">No public link</span>
-        </div></article><article class="take" tabindex="0" aria-labelledby="take-2-title" style="--d:160ms">
+        </div></article><article class="take" tabindex="0" aria-labelledby="take-4-title" style="--d:320ms">
         <div class="take-year">
-          <span class="take-no">Scene 05</span>
-          <span class="take-y">2020–22</span>
+          <span class="take-no">Scene 07</span>
+          <span class="take-y take-y--range">2020–22</span>
         </div>
         <div class="take-main">
-          <h3 id="take-2-title">Dotgo Bot Store &amp; RCS Developer Portal</h3>
+          <h3 id="take-4-title">Dotgo Bot Store &amp; RCS Developer Portal</h3>
           <div class="take-body">
             <div class="take-body-inner">
               <p>The full-stack ecosystem for RCS messaging: the Dotgo Bot Store and a developers’ portal for the next-generation messaging standard.</p>
@@ -2167,13 +2216,13 @@
         <div class="take-aside">
           <span class="take-kind">Gupshup · RCS</span>
           <span class="take-private">No public link</span>
-        </div></article><article class="take" tabindex="0" aria-labelledby="take-3-title" style="--d:240ms">
+        </div></article><article class="take" tabindex="0" aria-labelledby="take-5-title" style="--d:400ms">
         <div class="take-year">
-          <span class="take-no">Scene 06</span>
-          <span class="take-y">2018–20</span>
+          <span class="take-no">Scene 08</span>
+          <span class="take-y take-y--range">2018–20</span>
         </div>
         <div class="take-main">
-          <h3 id="take-3-title">Android Applications</h3>
+          <h3 id="take-5-title">Android Applications</h3>
           <div class="take-body">
             <div class="take-body-inner">
               <p>A set of Android apps built with React Native and Android Studio — job search, chat and utility tools.</p>
@@ -2187,13 +2236,13 @@
         <div class="take-aside">
           <span class="take-kind">Personal · Mobile</span>
           <span class="take-private">No public link</span>
-        </div></article><article class="take" tabindex="0" aria-labelledby="take-4-title" style="--d:320ms">
+        </div></article><article class="take" tabindex="0" aria-labelledby="take-6-title" style="--d:480ms">
         <div class="take-year">
-          <span class="take-no">Scene 07</span>
+          <span class="take-no">Scene 09</span>
           <span class="take-y">2020</span>
         </div>
         <div class="take-main">
-          <h3 id="take-4-title">Stock Market Prediction Platform</h3>
+          <h3 id="take-6-title">Stock Market Prediction Platform</h3>
           <div class="take-body">
             <div class="take-body-inner">
               <p>A real-time stock market predictor based on sentiment analysis of daily news and an artificial neural network.</p>
@@ -2212,11 +2261,11 @@
     </div>
   </section>
 
-  <section class="act act--craft" id="act-craft" data-scene="08" aria-labelledby="craft-title">
+  <section class="act act--craft" id="act-craft" data-scene="10" aria-labelledby="craft-title">
     <div class="shell">
       <header class="act-head" data-reveal>
         <span class="act-ghost" aria-hidden="true">III</span>
-        <p class="act-meta"><span class="n">Act III</span><span class="rule"></span><span>Scene 08 — Craft</span></p>
+        <p class="act-meta"><span class="n">Act III</span><span class="rule"></span><span>Scene 10 — Craft</span></p>
         <h2 id="craft-title">Craft</h2>
         <p class="sub">The work behind the work: clear contracts, calm systems and the loops that keep them that way.</p>
       </header>
@@ -2319,9 +2368,9 @@
     </div>
   </section>
 
-  <section class="intermission" id="intermission" data-scene="09" aria-labelledby="intermission-title">
+  <section class="intermission" id="intermission" data-scene="11" aria-labelledby="intermission-title">
     <div class="inter-inner">
-      <p class="inter-meta" data-reveal><span class="n">Intermission</span><span class="rule"></span><span>Scene 09</span></p>
+      <p class="inter-meta" data-reveal><span class="n">Intermission</span><span class="rule"></span><span>Scene 11</span></p>
       <div class="inter-head" data-reveal style="--d:80ms">
         <span class="inter-quote" aria-hidden="true">“</span>
         <h2 id="intermission-title">Selected accolades</h2>
@@ -2353,11 +2402,11 @@
 
   <div class="film-strip" aria-hidden="true"></div>
 
-  <section class="act act--credits" id="credits" data-scene="10" aria-labelledby="credits-title">
+  <section class="act act--credits" id="credits" data-scene="12" aria-labelledby="credits-title">
     <div class="shell">
       <header class="act-head credits-head" data-reveal>
         <span class="act-ghost" aria-hidden="true">IV</span>
-        <p class="act-meta"><span class="n">Coda</span><span class="rule"></span><span>Scene 10 — End Credits</span></p>
+        <p class="act-meta"><span class="n">Coda</span><span class="rule"></span><span>Scene 12 — End Credits</span></p>
         <h2 id="credits-title">End <em>Credits</em></h2>
         <p class="sub">Fade out. The best part is usually the conversation afterwards.</p>
       </header>
@@ -2391,7 +2440,7 @@
         </div>
       </div>
 
-      <div class="closing">
+      <div class="closing closing--single">
         <div class="now" data-reveal>
           <p class="label">In development</p>
           <ol class="now-list">
@@ -2407,11 +2456,7 @@
       </li>
           </ol>
         </div>
-        <div class="colophon" data-reveal style="--d:100ms">
-          <p class="label">Colophon</p>
-          <p class="colophon-body">Set in a Cormorant-style system serif. Built as one static page from a resume. No trackers, no external assets.</p>
-          <p class="copyright">© 2026 Shravan Bhat · Built from a resume · No trackers</p>
-        </div>
+        
       </div>
 
       <div class="end-card" data-reveal>
@@ -2421,7 +2466,7 @@
       </div>
 
       <footer class="credits-foot">
-        <a href="https://learn.bitstreak.in/portfolio/"><svg class="icon icon-arrowLeft" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m0 0 6-6m-6 6 6 6"/></svg> Portfolio Lab</a>
+        
         <span>Bengaluru, India · IST</span>
         <a href="#top">Back to top <span class="flip" aria-hidden="true"><svg class="icon icon-down" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m0 0-6-6m6 6 6-6"/></svg></span></a>
       </footer>
